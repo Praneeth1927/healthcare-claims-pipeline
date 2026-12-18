@@ -1,0 +1,75 @@
+version: 2
+
+models:
+  - name: stg_claims
+    description: "Cleaned, typed claims — one row per claim (synthetic data)."
+    columns:
+      - name: claim_id
+        tests: [unique, not_null]
+      - name: member_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_members')
+                field: member_id
+      - name: provider_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_providers')
+                field: provider_id
+      - name: service_date
+        tests: [not_null]
+      - name: claim_type
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Medical', 'Pharmacy']
+      - name: claim_status
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Paid', 'Denied', 'Pending']
+      - name: billed_amount
+        tests: [not_null]
+      - name: allowed_amount
+        tests: [not_null]
+      - name: paid_amount
+        tests: [not_null]
+
+  - name: stg_members
+    description: "Cleaned, typed members with derived age band (synthetic data)."
+    columns:
+      - name: member_id
+        tests: [unique, not_null]
+      - name: gender
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['F', 'M']
+      - name: plan_type
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['PPO', 'HMO', 'EPO', 'HDHP']
+      - name: enrollment_start
+        tests: [not_null]
+
+  - name: stg_providers
+    description: "Cleaned, typed providers (synthetic data)."
+    columns:
+      - name: provider_id
+        tests: [unique, not_null]
+      - name: specialty
+        tests: [not_null]
+      - name: network_status
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['In-Network', 'Out-of-Network']

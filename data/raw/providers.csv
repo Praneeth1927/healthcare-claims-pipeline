@@ -1,0 +1,151 @@
+provider_id,provider_name,specialty,state,network_status
+P00001,"Rodriguez, Figueroa and Sanchez Clinic",Emergency Medicine,MN,In-Network
+P00002,Doyle Ltd Health Center,Radiology,TX,In-Network
+P00003,"Mcclain, Miller and Henderson Health Center",Orthopedics,MN,In-Network
+P00004,Davis and Sons Clinic,Family Medicine,ND,In-Network
+P00005,"Guzman, Hoffman and Baldwin Care",Psychiatry,SD,In-Network
+P00006,"Gardner, Robinson and Lawrence Associates",Cardiology,IL,In-Network
+P00007,Blake and Sons Associates,Physical Therapy,ND,In-Network
+P00008,"Henderson, Ramirez and Lewis Associates",Ophthalmology,IA,In-Network
+P00009,Garcia-James Clinic,Emergency Medicine,ND,In-Network
+P00010,Abbott-Munoz Medical Group,Orthopedics,NY,In-Network
+P00011,Blair PLC Care,Pediatrics,FL,Out-of-Network
+P00012,Dudley Group Medical Group,Pediatrics,MN,In-Network
+P00013,Arnold Ltd Clinic,Orthopedics,FL,In-Network
+P00014,"Mcclure, Ward and Lee Health Center",Pediatrics,CA,In-Network
+P00015,Williams and Sons Medical Group,Internal Medicine,IA,In-Network
+P00016,Galloway-Wyatt Care,Emergency Medicine,FL,Out-of-Network
+P00017,James Group Clinic,Psychiatry,CA,In-Network
+P00018,"Flowers, Martin and Kelly Associates",Emergency Medicine,CA,In-Network
+P00019,"Adams, Zuniga and Wong Care",Orthopedics,CA,In-Network
+P00020,"Reid, Ferguson and Sanchez Clinic",Physical Therapy,MN,In-Network
+P00021,Gray-Mayo Medical Group,Internal Medicine,FL,In-Network
+P00022,"Watts, Robinson and Nguyen Clinic",Cardiology,ND,In-Network
+P00023,Perez Inc Clinic,Ophthalmology,FL,In-Network
+P00024,Morales-Jones Clinic,Family Medicine,MN,In-Network
+P00025,"Walter, Edwards and Rios Medical Group",Ophthalmology,MN,In-Network
+P00026,Wilkerson-Day Medical Group,Radiology,ND,In-Network
+P00027,Baker and Sons Clinic,Family Medicine,IL,In-Network
+P00028,"Hoffman, Baker and Richards Health Center",Pediatrics,IA,In-Network
+P00029,"Ross, Robinson and Bright Care",Cardiology,TX,In-Network
+P00030,"Snyder, Campos and Callahan Health Center",Radiology,FL,In-Network
+P00031,Burton Ltd Associates,Emergency Medicine,MN,In-Network
+P00032,Carlson-Cruz Care,Emergency Medicine,MN,In-Network
+P00033,"Ferrell, Rice and Maddox Associates",Radiology,FL,In-Network
+P00034,Frazier Inc Associates,OB/GYN,WI,Out-of-Network
+P00035,"Dyer, Potter and Mack Medical Group",Radiology,WI,Out-of-Network
+P00036,Rodriguez-Graham Care,Emergency Medicine,ND,In-Network
+P00037,Smith-Bowen Medical Group,Cardiology,SD,In-Network
+P00038,"Baker, Mason and White Clinic",Radiology,IL,In-Network
+P00039,Harrell LLC Care,OB/GYN,MN,In-Network
+P00040,"Romero, Gonzalez and Brooks Clinic",Cardiology,ND,In-Network
+P00041,Ryan PLC Clinic,Family Medicine,MN,In-Network
+P00042,George Group Care,Pediatrics,WI,Out-of-Network
+P00043,Rodriguez LLC Care,Pediatrics,MN,In-Network
+P00044,Allen-Allen Care,Ophthalmology,WI,In-Network
+P00045,"Arroyo, Miller and Tucker Medical Group",Psychiatry,FL,In-Network
+P00046,Spence PLC Clinic,Radiology,SD,In-Network
+P00047,Anderson Group Clinic,OB/GYN,SD,In-Network
+P00048,"Martin, Rose and Obrien Clinic",Physical Therapy,MN,In-Network
+P00049,Hickman Ltd Health Center,Emergency Medicine,MN,In-Network
+P00050,"Harris, Collins and Carney Care",Radiology,MN,Out-of-Network
+P00051,"Brooks, Lam and Hayes Health Center",Cardiology,MN,In-Network
+P00052,Walker LLC Associates,Emergency Medicine,SD,Out-of-Network
+P00053,Chapman and Sons Clinic,Psychiatry,TX,In-Network
+P00054,"Robinson, Jones and Welch Health Center",Emergency Medicine,ND,In-Network
+P00055,Jones Inc Care,Physical Therapy,WI,In-Network
+P00056,Jones-Young Health Center,Dermatology,NY,In-Network
+P00057,"Washington, Ryan and Cummings Clinic",Ophthalmology,FL,In-Network
+P00058,"Johnston, Sanchez and Kennedy Associates",OB/GYN,IL,In-Network
+P00059,Lee-Davis Associates,Radiology,ND,In-Network
+P00060,Gomez-Jenkins Care,Dermatology,CA,In-Network
+P00061,"Brown, Valdez and Lucas Medical Group",Dermatology,SD,In-Network
+P00062,Powell LLC Care,Radiology,CA,In-Network
+P00063,Wright and Sons Medical Group,Dermatology,IL,In-Network
+P00064,"West, Henderson and Ramirez Health Center",Physical Therapy,ND,In-Network
+P00065,Baxter Inc Clinic,Psychiatry,FL,In-Network
+P00066,Morton-Chase Medical Group,Emergency Medicine,CA,In-Network
+P00067,Williams PLC Health Center,Physical Therapy,SD,In-Network
+P00068,Novak and Sons Care,OB/GYN,ND,In-Network
+P00069,Russell Group Health Center,Internal Medicine,SD,In-Network
+P00070,Hancock Inc Associates,Psychiatry,MN,In-Network
+P00071,Gray Group Care,Emergency Medicine,SD,In-Network
+P00072,House-Glover Associates,Orthopedics,TX,In-Network
+P00073,Henderson-Bernard Care,Emergency Medicine,IA,In-Network
+P00074,"Stanley, Tucker and Lee Clinic",Radiology,WI,In-Network
+P00075,Novak PLC Care,Orthopedics,MN,In-Network
+P00076,"Daniels, Adkins and Brown Medical Group",Orthopedics,SD,In-Network
+P00077,"Woods, Calhoun and Schmidt Health Center",Cardiology,ND,In-Network
+P00078,Yu Inc Care,Radiology,MN,Out-of-Network
+P00079,Jones Inc Health Center,Emergency Medicine,TX,In-Network
+P00080,"Hensley, Powell and David Health Center",Dermatology,MN,In-Network
+P00081,"Sanchez, Wheeler and Harvey Medical Group",Physical Therapy,NY,In-Network
+P00082,Sandoval-Cunningham Associates,Family Medicine,IL,Out-of-Network
+P00083,Donovan-Harris Clinic,Family Medicine,MN,In-Network
+P00084,"Edwards, Baker and Anderson Associates",Family Medicine,ND,In-Network
+P00085,"Evans, Stewart and Walton Care",Emergency Medicine,MN,In-Network
+P00086,Smith PLC Care,Pediatrics,IA,In-Network
+P00087,"Ferrell, Jones and Lewis Health Center",Dermatology,TX,In-Network
+P00088,Anderson-Bailey Medical Group,Family Medicine,TX,Out-of-Network
+P00089,Suarez LLC Care,Radiology,WI,Out-of-Network
+P00090,Moore-Bass Clinic,Dermatology,SD,In-Network
+P00091,"Turner, Riggs and Roman Care",Radiology,WI,In-Network
+P00092,"Smith, Montoya and Evans Associates",Orthopedics,FL,Out-of-Network
+P00093,"Garcia, Humphrey and Baker Care",Dermatology,ND,Out-of-Network
+P00094,Newton and Sons Medical Group,Family Medicine,MN,Out-of-Network
+P00095,Campbell-Clark Associates,Dermatology,MN,In-Network
+P00096,Harris-Walters Medical Group,Family Medicine,NY,In-Network
+P00097,Wagner-King Associates,Physical Therapy,ND,In-Network
+P00098,Davis Group Care,Dermatology,NY,In-Network
+P00099,Williams-Cook Health Center,OB/GYN,IA,In-Network
+P00100,Walsh LLC Health Center,Emergency Medicine,WI,In-Network
+P00101,Figueroa PLC Care,Physical Therapy,IA,In-Network
+P00102,"Patterson, Smith and Jones Care",Family Medicine,TX,In-Network
+P00103,"Mckee, Gardner and Davenport Clinic",Physical Therapy,MN,In-Network
+P00104,"Tran, Jordan and Williams Medical Group",OB/GYN,NY,In-Network
+P00105,Nolan-Flynn Clinic,Internal Medicine,NY,In-Network
+P00106,Nolan and Sons Associates,Dermatology,FL,In-Network
+P00107,"Wright, Garcia and Deleon Medical Group",Orthopedics,IA,In-Network
+P00108,Dickson-Brady Health Center,Pediatrics,CA,In-Network
+P00109,Hancock and Sons Clinic,OB/GYN,SD,In-Network
+P00110,Johnson-Doyle Health Center,OB/GYN,TX,Out-of-Network
+P00111,Patton-Jenkins Associates,Dermatology,MN,In-Network
+P00112,"Shields, Cochran and Adams Clinic",OB/GYN,MN,In-Network
+P00113,"Rodriguez, Brennan and Garrison Medical Group",Internal Medicine,IL,Out-of-Network
+P00114,Gonzalez Group Care,Emergency Medicine,ND,Out-of-Network
+P00115,Torres-Pope Medical Group,Dermatology,ND,In-Network
+P00116,Walker Ltd Medical Group,Pediatrics,MN,In-Network
+P00117,Ross LLC Health Center,Cardiology,WI,Out-of-Network
+P00118,Rasmussen LLC Health Center,Psychiatry,MN,In-Network
+P00119,May-Ross Health Center,Psychiatry,ND,In-Network
+P00120,"Rivera, Johnson and Wiley Health Center",Physical Therapy,IL,In-Network
+P00121,White-Estes Medical Group,Emergency Medicine,ND,In-Network
+P00122,Johnson-Carlson Clinic,Cardiology,TX,In-Network
+P00123,Chandler-Edwards Clinic,Psychiatry,MN,Out-of-Network
+P00124,"Joyce, Wilson and Lam Health Center",Dermatology,FL,In-Network
+P00125,Scott Ltd Clinic,Pediatrics,FL,In-Network
+P00126,Smith-Frost Care,Family Medicine,MN,In-Network
+P00127,"Mcdaniel, Bentley and Mclaughlin Associates",Pediatrics,NY,In-Network
+P00128,Diaz Inc Clinic,Internal Medicine,FL,In-Network
+P00129,"Mccall, Hanson and Alvarado Medical Group",Physical Therapy,MN,In-Network
+P00130,Cortez LLC Associates,Psychiatry,MN,In-Network
+P00131,"Parker, Ortiz and Powell Health Center",Radiology,NY,In-Network
+P00132,Spencer-Lee Medical Group,Emergency Medicine,IL,In-Network
+P00133,"Bentley, Byrd and Orr Health Center",Radiology,IL,In-Network
+P00134,"Carroll, Sullivan and Bass Care",Physical Therapy,IA,In-Network
+P00135,Mitchell-Jordan Health Center,Pediatrics,FL,Out-of-Network
+P00136,"Lawson, Morris and Ramos Clinic",OB/GYN,MN,Out-of-Network
+P00137,"Lewis, Kennedy and Santana Health Center",Psychiatry,IL,In-Network
+P00138,"Jackson, Miller and Robertson Associates",Internal Medicine,MN,In-Network
+P00139,"Harvey, Davis and Crane Clinic",Radiology,NY,In-Network
+P00140,Chambers and Sons Health Center,Emergency Medicine,MN,In-Network
+P00141,Hernandez Inc Associates,Orthopedics,IA,In-Network
+P00142,Riggs PLC Health Center,Physical Therapy,WI,In-Network
+P00143,Gibson Ltd Medical Group,Orthopedics,SD,Out-of-Network
+P00144,"Lee, Horton and Snyder Health Center",Internal Medicine,SD,In-Network
+P00145,Hernandez Ltd Care,Orthopedics,FL,In-Network
+P00146,Stafford Inc Care,Psychiatry,WI,In-Network
+P00147,Robinson-Brock Care,Cardiology,MN,In-Network
+P00148,"Holmes, Williams and Wright Associates",Radiology,TX,In-Network
+P00149,Bryant Group Medical Group,Internal Medicine,TX,In-Network
+P00150,"Schmidt, Hansen and Stewart Clinic",Internal Medicine,FL,In-Network

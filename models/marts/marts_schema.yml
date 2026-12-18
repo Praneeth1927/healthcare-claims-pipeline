@@ -1,0 +1,60 @@
+version: 2
+
+models:
+  - name: fct_claims
+    description: "Fact table — one row per claim, enriched with member/provider attributes (synthetic data)."
+    columns:
+      - name: claim_id
+        tests: [unique, not_null]
+      - name: member_id
+        tests: [not_null]
+      - name: provider_id
+        tests: [not_null]
+      - name: claim_status
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['Paid', 'Denied', 'Pending']
+      - name: claim_type
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['Medical', 'Pharmacy']
+      - name: member_age_band
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['0-17', '18-34', '35-49', '50-64', '65+']
+
+  - name: dim_members
+    description: "Member dimension (synthetic data)."
+    columns:
+      - name: member_id
+        tests: [unique, not_null]
+
+  - name: dim_providers
+    description: "Provider dimension (synthetic data)."
+    columns:
+      - name: provider_id
+        tests: [unique, not_null]
+
+  - name: mart_claims_monthly_trends
+    description: "Monthly claim volume, dollars and denial rate by claim type."
+    columns:
+      - name: claim_count
+        tests: [not_null]
+
+  - name: mart_denial_analysis
+    description: "Denials sliced by denial reason, specialty and plan type."
+    columns:
+      - name: analysis_dimension
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['denial_reason', 'specialty', 'plan_type']
+
+  - name: mart_member_utilization
+    description: "Per-member per-year utilization, PMPM cost and high-cost flag."
+    columns:
+      - name: pmpm_cost
+        tests: [not_null]

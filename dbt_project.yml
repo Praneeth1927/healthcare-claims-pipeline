@@ -1,0 +1,30 @@
+name: 'healthcare_claims'
+version: '1.0.0'
+config-version: 2
+
+profile: 'healthcare_claims'
+
+model-paths: ["models"]
+test-paths: ["tests"]
+seed-paths: ["data/raw"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+seeds:
+  healthcare_claims:
+    +column_types:
+      billed_amount: "decimal(12,2)"
+      allowed_amount: "decimal(12,2)"
+      paid_amount: "decimal(12,2)"
+      birth_year: "integer"
+
+models:
+  healthcare_claims:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
